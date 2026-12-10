@@ -2,7 +2,7 @@
 
 Classification d'IRM cérébrales en 4 classes (**Notumor**, **Glioma**, **Meningioma**, **Pituitary**) : comparaison de CNN (from scratch et pré-entraînés) et d'un Vision Transformer, puis déploiement du meilleur modèle dans une application Gradio.
 
-**Binôme :** Abdelkarim Qhatti & Rani Ben Messaoud
+**Binôme :** Abdelkarim Chatti & Rani Ben Messaoud
 
 > ⚠️ **Avertissement :** projet pédagogique. Le modèle n'est pas un dispositif médical et ne pose aucun diagnostic. N'envoyez aucune image de patient réel à l'application.
 

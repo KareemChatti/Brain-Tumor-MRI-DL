@@ -55,7 +55,7 @@ with gr.Blocks(title="Classification de tumeurs cérébrales (IRM)") as demo:
     bouton = gr.Button("Analyser", variant="primary")
     bouton.click(predire, inputs=entree, outputs=sortie)
     entree.change(predire, inputs=entree, outputs=sortie)
-    gr.Markdown("Projet de Abdelkarim Qhatti & Rani Ben Messaoud · "
+    gr.Markdown("Projet de Abdelkarim Chatti & Rani Ben Messaoud · "
                 "[Dépôt GitHub](https://github.com/KareemChatti/Brain-Tumor-MRI-DL) · "
                 "[Modèle](https://huggingface.co/Chattix02/brain-tumor-vit)")
 
