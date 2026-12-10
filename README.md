@@ -6,6 +6,8 @@ Classification d'IRM cérébrales en 4 classes (**Notumor**, **Glioma**, **Menin
 
 > ⚠️ **Avertissement :** projet pédagogique. Le modèle n'est pas un dispositif médical et ne pose aucun diagnostic. N'envoyez aucune image de patient réel à l'application.
 
+**🚀 Démo en ligne :** https://huggingface.co/spaces/Chattix02/brain-tumor-vit
+
 ## Dataset
 
 [Simezu/brain-tumour-MRI-scan](https://huggingface.co/datasets/Simezu/brain-tumour-MRI-scan) (Hugging Face) : 5 712 images d'entraînement (dont 20 % pour la validation) et 1 311 images de test. Les notebooks le téléchargent automatiquement.
@@ -16,7 +18,7 @@ Classification d'IRM cérébrales en 4 classes (**Notumor**, **Glioma**, **Menin
 |---|---|
 | [`notebooks/01_Jalon1_CNN_TransferLearning.ipynb`](notebooks/01_Jalon1_CNN_TransferLearning.ipynb) | Exploration, baselines, CNN from scratch, transfer learning (ResNet50, EfficientNetB0) et fine-tuning |
 | [`notebooks/02_Jalon2_ViT_Comparaison.ipynb`](notebooks/02_Jalon2_ViT_Comparaison.ipynb) | Vision Transformer, comparaison CNN / ViT, évaluation unique sur le test, modèle final |
-| [`app/`](app/) | Application Gradio (Hugging Face Spaces) |
+| [`app/`](app/) | Application Gradio, déployée sur [Hugging Face Spaces](https://huggingface.co/spaces/Chattix02/brain-tumor-vit) |
 | [`notebooks/archive/`](notebooks/archive/) | Premières versions du notebook ViT |
 
 ## Résultats

@@ -1,3 +1,8 @@
+try:
+    import spaces  # disponible uniquement sur Hugging Face Spaces (ZeroGPU)
+except ImportError:
+    spaces = None
+
 import numpy as np
 import tensorflow as tf
 import keras
@@ -25,6 +30,14 @@ def predire(image):
     logits = modele.predict(x, verbose=0)
     probs = tf.nn.softmax(tf.cast(logits, tf.float32), axis=1).numpy()[0]
     return {f"{c} — {NOMS[c]}": float(p) for c, p in zip(CLASSES, probs)}
+
+
+# ZeroGPU exige au moins une fonction @spaces.GPU au démarrage.
+# Le modèle TensorFlow tourne sur CPU : cette fonction n'est jamais appelée.
+if spaces is not None:
+    @spaces.GPU
+    def _zerogpu_requis():
+        return None
 
 
 AVERTISSEMENT = """
